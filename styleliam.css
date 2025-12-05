@@ -1,0 +1,54 @@
+/* STYLE GLOBAL */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f4f4f4;
+    color: #222;
+    text-align: center;
+}
+
+/* CONTENEUR */
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* TITRES */
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+/* IMAGES */
+.main-photo {
+    max-width: 260px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.helmet {
+    max-width: 150px;
+    border-radius: 10px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.helmet:hover {
+    transform: scale(1.05);
+}
+
+/* LISTES */
+.ranking, .season {
+    text-align: left;
+    margin-top: 25px;
+}
+
+ol {
+    padding-left: 20px;
+}
+/* Reset simple */
+* { box-sizing: border-box; margin: 0; padding: 0; }
